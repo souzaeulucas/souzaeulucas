@@ -23,7 +23,7 @@
 
 ## 🚀 Projetos em destaque
 
-### 🏥 Clínica Fácil
+### 🏥 Lumen Saúde
 
 Sistema web desenvolvido para solucionar um problema real de gestão de pré-agendamentos, retornos e controle de sessões em uma clínica escola.
 
@@ -35,9 +35,9 @@ Sistema web desenvolvido para solucionar um problema real de gestão de pré-age
 - 💬 Integração com WhatsApp  
 - 📊 Dashboard com visão geral  
 
-#### 🔗 [Acessar Clínica Fácil](https://clinicafacil.vercel.app/)
+#### 🔗 [Acessar Lumen Saúde](https://lumen-saude.vercel.app/)
 #### 🤖 Demonstração Rápida
-**Acesse agora:** [https://portfolio-clinicafacil.vercel.app](https://portfolio-clinicafacil.vercel.app)
+**Acesse agora:** [https://portfolio-lumensaude.vercel.app](https://portfolio-lumensaude.vercel.app)
 
 > [!IMPORTANT]
 > **DICA PARA RECRUTADORES**: No login, utilize o botão **"Acesso para Recrutadores"** para entrar instantaneamente com dados de demonstração já preenchidos e visualizar as métricas do sistema em funcionamento.
@@ -84,7 +84,7 @@ Projeto para prática de lógica de programação e manipulação de DOM.
 
 ## 🏆 Destaques
 
-✅ Clínica Fácil — sistema desenvolvido para resolver um problema real de gestão de pacientes.
+✅ Lumen Saúde — sistema desenvolvido para resolver um problema real de gestão de pacientes.
 
 ✅ To-Do Pro — aplicação web com persistência de dados usando localStorage.
 
