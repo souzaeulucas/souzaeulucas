@@ -24,7 +24,10 @@
 ## 🚀 Projetos em destaque
 
 ### 🏥 Clínica Fácil
-Sistema completo de gestão de pacientes desenvolvido para resolver um problema real em uma clínica.
+
+Sistema web desenvolvido para solucionar um problema real de gestão de pré-agendamentos, retornos e controle de sessões em uma clínica escola.
+
+**Stack:** React • TypeScript • PostgreSQL • Supabase
 
 - 📅 Controle de agendamentos  
 - 👥 Gestão de pacientes (CRUD completo)  
@@ -32,7 +35,7 @@ Sistema completo de gestão de pacientes desenvolvido para resolver um problema 
 - 💬 Integração com WhatsApp  
 - 📊 Dashboard com visão geral  
 
-#### 🔗 https://clinicafacil.vercel.app/
+#### 🔗 [Acessar Clínica Fácil](https://clinicafacil.vercel.app/)
 #### 🤖 Demonstração Rápida
 **Acesse agora:** [https://portfolio-clinicafacil.vercel.app](https://portfolio-clinicafacil.vercel.app)
 
@@ -44,14 +47,14 @@ Sistema completo de gestão de pacientes desenvolvido para resolver um problema 
 ### 📝 To-Do Pro
 Aplicação de lista de tarefas com filtros, persistência de dados e manipulação de estado com JavaScript puro.
 
-🔗 https://souzaeulucas.github.io/todo-pro/
+🔗 [Acessar To-Do Pro](https://souzaeulucas.github.io/todo-pro/)
 
 ---
 
 ### 🧮 Calculadora Web
 Projeto para prática de lógica de programação e manipulação de DOM.
 
-🔗 https://souzaeulucas.github.io/calculadora-js/
+🔗 [Acessar Calculadora Web](https://souzaeulucas.github.io/calculadora-js/)
 
 ---
 
@@ -61,35 +64,39 @@ Projeto para prática de lógica de programação e manipulação de DOM.
   <img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5"/>
   <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3"/>
   <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 </p>
 
 ---
 
-## 📚 Em aprendizado
+## 📚 Atualmente estudando
 
-- Git e GitHub  
-- Integração com APIs  
-- Boas práticas de desenvolvimento  
+- Git e GitHub
+- Integração com APIs REST
+- Boas práticas de desenvolvimento
+- React e TypeScript
+- Banco de dados PostgreSQL
 
 ---
 
-## 🏆 Conquistas GitHub
+## 🏆 Destaques
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=souzaeulucas&theme=darkhub&no-frame=true&margin-w=15"/>
-</p>
+✅ Clínica Fácil — sistema desenvolvido para resolver um problema real de gestão de pacientes.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souzaeulucas&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f85149&hide_border=true"/>
-</p>
+✅ To-Do Pro — aplicação web com persistência de dados usando localStorage.
+
+✅ Calculadora Web — projeto para prática de lógica de programação e JavaScript.
+
+✅ GitHub Pages — projetos publicados online e acessíveis para demonstração.
 
 ---
 
 ## 📌 Objetivo
 
-Atuar na área de Tecnologia, contribuindo com soluções práticas e eficientes, enquanto continuo desenvolvendo minhas habilidades técnicas.
+Busco minha primeira oportunidade na área de Tecnologia para aplicar meus conhecimentos em desenvolvimento de sistemas, contribuir com soluções práticas e continuar evoluindo profissionalmente através de projetos reais.
 
 ---
 
@@ -102,10 +109,4 @@ Atuar na área de Tecnologia, contribuindo com soluções práticas e eficientes
   <a href="https://www.linkedin.com/in/souzaeulucas">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-</p>
-
----
-
-<p align="center">
-✨ "Eficiência, empatia e excelência no atendimento." ✨
 </p>
