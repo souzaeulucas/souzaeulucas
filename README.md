@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/souzaeulucas/souzaeulucas/blob/main/NEWCASE.png" width="100%" />
+  <img src="https://raw.githubusercontent.com/souzaeulucas/souzaeulucas/main/NEWCASE.png" width="100%" />
 </p>
 
 <h1 align="center">👋 Olá, eu sou o Lucas Souza</h1>
@@ -78,11 +78,11 @@ Projeto para prática de lógica de programação e manipulação de DOM.
 ## 🏆 Conquistas GitHub
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=souzaeulucas&theme=algolia&no-frame=true&row=1&column=6"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=souzaeulucas&theme=darkhub&no-frame=true&margin-w=15"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souzaeulucas&theme=github-dark&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souzaeulucas&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f85149&hide_border=true"/>
 </p>
 
 ---
