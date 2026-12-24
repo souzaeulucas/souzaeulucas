@@ -23,7 +23,7 @@
 
 ## 🚀 Projetos em destaque
 
-### 🏥 Lumen Saúde
+### 🏥 TrilhaCare
 
 Sistema web desenvolvido para solucionar um problema real de gestão de pré-agendamentos, retornos e controle de sessões em uma clínica escola.
 
@@ -35,9 +35,9 @@ Sistema web desenvolvido para solucionar um problema real de gestão de pré-age
 - 💬 Integração com WhatsApp  
 - 📊 Dashboard com visão geral  
 
-#### 🔗 [Acessar Lumen Saúde](https://lumen-saude.vercel.app/)
+#### 🔗 [Acessar TrilhaCare](https://trilhacare.vercel.app/)
 #### 🤖 Demonstração Rápida
-**Acesse agora:** [https://portfolio-lumensaude.vercel.app](https://portfolio-lumensaude.vercel.app)
+**Acesse agora:** [https://portfolio-trilhacare.vercel.app/](https://portfolio-trilhacare.vercel.app/)
 
 > [!IMPORTANT]
 > **DICA PARA RECRUTADORES**: No login, utilize o botão **"Acesso para Recrutadores"** para entrar instantaneamente com dados de demonstração já preenchidos e visualizar as métricas do sistema em funcionamento.
